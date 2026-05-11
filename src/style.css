@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #f4f7fc;
+  color: #1e2a3e;
+  line-height: 1.5;
+}
+
+.demo-card {
+  background: white;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.1);
+  transition: 0.2s ease;
+}
+
+.code-snippet {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 1rem 1.5rem;
+  border-radius: 1.25rem;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.85rem;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border-left: 4px solid #3b82f6;
+}
+
+.code-snippet pre {
+  margin: 0;
+  font-family: monospace;
+}
+
+.nav-link {
+  background: #eef2f5;
+  padding: 0.6rem 1.3rem;
+  border-radius: 60px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #1e4663;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.nav-link.router-link-active {
+  background: #1e4663;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link:hover:not(.router-link-active) {
+  background: #dce5ec;
+  transform: translateY(-2px);
+}
+
+.pattern-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.pattern-header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #1f3b4c, #2b5f8a);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+@media (max-width: 640px) {
+  .pattern-header h1 {
+    font-size: 1.6rem;
+  }
+}
