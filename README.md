@@ -12,7 +12,7 @@ A modern, interactive portfolio project demonstrating how CSS Grid can replace t
 
 ## ✨ Live Demo
 
-[View Live Demo](#) *(Add your deployment link here)*
+[View Live Demo](#): https://timely-boba-434fe9.netlify.app/
 
 ## 📋 Table of Contents
 
